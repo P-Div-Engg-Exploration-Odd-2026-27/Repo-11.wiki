@@ -1,5 +1,19 @@
 1.MODELING
 
+<img width="601" height="595" alt="WhatsApp Image 2026-11-16 at 3 42 23 PM" src="https://github.com/user-attachments/assets/926bf992-d96d-42b1-b3e9-6e8fda23a470" />
+
+
+
+<img width="516" height="592" alt="WhatsApp Image 2026-11-16 at 3 42 24 PM" src="https://github.com/user-attachments/assets/7a207b83-44e4-4476-af5e-b1b4e21907b4" />
+
+
+
+
+ASSEMBLY
+
+
+
+<img width="600" height="652" alt="image" src="https://github.com/user-attachments/assets/4fe90728-1617-4306-97a6-3ed4f882d05b" />
 
 
 
