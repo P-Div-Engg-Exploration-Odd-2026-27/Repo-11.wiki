@@ -5,6 +5,8 @@
 
 
 2.CIRCUIT DIAGRAM
+
+
 VOICE MODULE
 <img width="712" height="722" alt="image" src="https://github.com/user-attachments/assets/d0b681e7-0079-4444-a958-6b34ad44b4bf" />
 
