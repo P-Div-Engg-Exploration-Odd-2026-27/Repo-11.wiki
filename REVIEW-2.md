@@ -28,24 +28,30 @@ ASSEMBLY
 
 FLOW CHART
 
+
+
 DC MOTORS
+
 <img width="240" height="665" alt="image" src="https://github.com/user-attachments/assets/3856ce40-3f67-4b13-8d23-1b9390bce55c" />
 
 
 
 LCD
+
 <img width="316" height="677" alt="image" src="https://github.com/user-attachments/assets/2663c409-b3b2-4de0-89f3-3419382e57d8" />
 
 
 
 
 IR SENSORS
+
 <img width="363" height="702" alt="image" src="https://github.com/user-attachments/assets/eee034d3-032e-41c8-96c9-5f601c7df2c1" />
 
 
 
 
 VOICE MODULE
+
 <img width="290" height="711" alt="image" src="https://github.com/user-attachments/assets/63ca1819-32cc-4ec6-b1ca-50bbbf2c6dd4" />
 
 
