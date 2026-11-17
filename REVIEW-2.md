@@ -95,30 +95,6 @@ BILLS OF MATERIALS
 
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--></style>
-Sl. No. | Part Name / Drawing | Person Responsible | Name of Material | Specification | Qty | Fabrication Process if Needed | PRICE RANGE
--- | -- | -- | -- | -- | -- | -- | --
-1 | Microcontroller |   | ESP-32 | ATmega328P, 5V | 1 | None | 200-300
-2 | Display Unit |   | LCD Display | 16×2 I2C | 1 | Mounting | 150-250
-3 | Obstacle Sensor |   | Ultrasonic Sensor | HC-SR04, 5V | 1 | Mounting | 70-150
-4 | Robot Arms |   | Servo Motors | SG90, 9g | 2 | 3D Printing | 200-400
-5 | Magnetic Suspension |   | Electromagnets | 12V DC, Small | 4 | Coil Mounting | 600-800
-6 | Rotation Mechanism |   | DC Geared Motor | Low-speed DC | 1 | Motor Mounting | 150-250
-7 | Power Source |   | Li-ion Battery Pack | 7.4V Rechargeable | 1 | Battery Housing | 400-600
-8 | Motor Control |   | L298N Motor Driver | Dual H-Bridge | 1 | PCB Mounting | 100-250
-9 | Electrical Connections |   | Jumper Wires | Male-Male/Female | 1 Set | None | 100-200
-10 | Main Robot Body |   | Acrylic | Lightweight Structure | 1 | 3D Printing / Cutting | 200-400
-11 | Magnetic Components |   | Neodymium Magnets | Permanent Magnets | 4 | Mounting | 200-400
-12 | Position Sensing |   | Hall Effect Sensors | MF Detection | 4 | PCB Mounting | 200-400
-13 | Coil Control Circuit |   | MOSFET Driver Modules | Electromagnet Switching | 1 Set | PCB Assembly | 300-600
-14 | Power Regulation |   | DC-DC Converter | Voltage Regulation | 1 | PCB Mounting | 500-900
-
-<!--EndFragment-->
-</body>
-</html>
-
 
 
 
