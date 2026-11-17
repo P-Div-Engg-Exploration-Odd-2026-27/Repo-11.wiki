@@ -4,6 +4,12 @@
 
 
 
+
+<img width="393" height="542" alt="image" src="https://github.com/user-attachments/assets/e23ec7f5-35cd-476f-ae03-ad300b9d14af" />
+
+
+
+
 <img width="516" height="592" alt="WhatsApp Image 2026-11-16 at 3 42 24 PM" src="https://github.com/user-attachments/assets/7a207b83-44e4-4476-af5e-b1b4e21907b4" />
 
 
@@ -25,17 +31,17 @@ VOICE MODULE
 <img width="712" height="722" alt="image" src="https://github.com/user-attachments/assets/d0b681e7-0079-4444-a958-6b34ad44b4bf" />
 
 SENSOR
-<img width="515" height="650" alt="image" src="https://github.com/user-attachments/assets/5c6e175b-a019-4ceb-97ec-f03bf16af383" />
+<img width="462" height="497" alt="Screenshot 2026-11-17 093556" src="https://github.com/user-attachments/assets/5f595cfd-d7f6-4f04-8be1-a37d2781b9fa" />
 
 DC MOTOR
 
-<img width="482" height="645" alt="image" src="https://github.com/user-attachments/assets/908af071-e910-43f0-bd10-4861bb2f04f8" />
+<img width="309" height="446" alt="image" src="https://github.com/user-attachments/assets/4432ce47-52bf-46e2-8fde-a4ea982cd251" />
 
 
 
 LCD
 
-<img width="734" height="360" alt="image" src="https://github.com/user-attachments/assets/6b2f8728-6ce2-4396-8229-dd05fd403e03" />
+<img width="729" height="381" alt="image" src="https://github.com/user-attachments/assets/a1ff3b0c-c273-4e70-b1ec-1d3b7a6c7e69" />
 
 
 
