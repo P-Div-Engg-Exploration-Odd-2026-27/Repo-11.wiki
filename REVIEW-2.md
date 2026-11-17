@@ -97,6 +97,13 @@ BILLS OF MATERIALS
 
 
 
+<img width="802" height="254" alt="image" src="https://github.com/user-attachments/assets/d442a9a8-a7d4-4665-8e65-54f6dc48c593" />
+
+
+
+
+
+
 
 
 
