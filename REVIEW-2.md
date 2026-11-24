@@ -27,22 +27,6 @@ ASSEMBLY
 2.CIRCUIT DIAGRAM
 
 
-VOICE MODULE
-<img width="712" height="722" alt="image" src="https://github.com/user-attachments/assets/d0b681e7-0079-4444-a958-6b34ad44b4bf" />
-
-SENSOR
-<img width="462" height="497" alt="Screenshot 2026-11-17 093556" src="https://github.com/user-attachments/assets/5f595cfd-d7f6-4f04-8be1-a37d2781b9fa" />
-
-DC MOTOR
-
-<img width="309" height="446" alt="image" src="https://github.com/user-attachments/assets/4432ce47-52bf-46e2-8fde-a4ea982cd251" />
-
-
-
-LCD
-
-<img width="729" height="381" alt="image" src="https://github.com/user-attachments/assets/a1ff3b0c-c273-4e70-b1ec-1d3b7a6c7e69" />
-
 
 
 
