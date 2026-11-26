@@ -96,6 +96,11 @@ MECHANISMS AND RESOURCES SPECIFICATIONS
 
 
 
+MECHANISMS
+A slider push mechanism  is a mechanical assembly that converts rotary motion into straight-line (linear) pushing motion, or uses a linear push to lock and release a moving block.
+
+
+
 
 
 
