@@ -1,0 +1,14 @@
+
+<img width="1600" height="900" alt="FACE" src="https://github.com/user-attachments/assets/6ba437c6-c2cd-4689-bec7-6c6ed8e3ff76" />
+
+
+
+<img width="1600" height="900" alt="BODY" src="https://github.com/user-attachments/assets/32aafed7-9c62-43c0-b8f4-2e06f12b4dd8" />
+
+
+
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-11-26 at 11 03 37 AM" src="https://github.com/user-attachments/assets/d2da6741-b4dc-4f11-8ce3-2bc7f2696351" />
+
+
+
