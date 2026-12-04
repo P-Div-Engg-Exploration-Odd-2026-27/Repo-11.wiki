@@ -81,7 +81,7 @@ BILLS OF MATERIALS
 
 
 
-<img width="802" height="254" alt="image" src="https://github.com/user-attachments/assets/d442a9a8-a7d4-4665-8e65-54f6dc48c593" />
+<img width="998" height="197" alt="Screenshot 2026-12-04 091436" src="https://github.com/user-attachments/assets/3cf74d3e-1091-49b7-9ec7-1383d679e034" />
 
 
 
@@ -91,7 +91,8 @@ BILLS OF MATERIALS
 
 
 
-MECHANISMS AND RESOURCES SPECIFICATIONS
+
+MECHANISMS 
 
 
 
