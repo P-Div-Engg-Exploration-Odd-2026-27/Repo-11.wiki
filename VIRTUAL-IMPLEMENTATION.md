@@ -19,3 +19,23 @@
 
 
 
+assembly of final model
+
+
+
+
+<img width="586" height="667" alt="image" src="https://github.com/user-attachments/assets/c9f46c82-ee39-4629-92bd-29c96bdc517a" />
+
+
+
+
+
+Modular Kit
+
+1.esp32
+2.Relay
+3.DC motor
+
+
+
+
